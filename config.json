@@ -1,0 +1,35 @@
+{
+ "token":"xxxxxxxxx",/*discord bot token*/
+  "clientID": "xxxxxxxxxx", /*client id */
+  "prefix": "x",/* set your prefix*/
+  "invite":"xxxxxx",/*discord bot invite link*/
+  "mongoURL": "xxxxxx", /* mongodb url*/
+  "channels":{
+  "logChannel":"xxxxx", /* log channel*/
+    "debug":"xxxxx"
+/* Debug channel*/
+},
+
+  
+    
+  
+  "badge":{
+    
+    "invite":"xxxx",/* badge must be url*/
+    "game":"xxxxxxx",
+    "lover":"xxxxxx"
+  },
+  "support":"xxxx",/* support server link*/
+  "embed":{
+  "Color":"xxxx",/* embeds hex color code*/
+  "footer":"BoBo team" /* footer embeds*/
+
+},
+  "webhook":{
+    "id":"xxxxx",/* webhook Id*/
+     "token":"xxxx"/* webhook token*/
+  }
+  
+  
+  
+}
